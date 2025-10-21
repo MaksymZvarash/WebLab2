@@ -1,0 +1,140 @@
+/* основні стилі сторінок */
+body {
+    background-color: #f0f8ff;
+    color: #000;
+    font-family: Verdana, sans-serif;
+    margin: 5%;
+    line-height: normal;
+}
+
+/* селектори тегів */
+h3, h4 {
+    color: darkblue;
+    text-align: center;
+}
+
+/* селектори ідентифікаторів */
+#info, #contacts {
+    background: linear-gradient(45deg, #e0fcff, #c5feff, #62cdff);
+    padding: 10px;
+    border: 2px solid lightblue;
+}
+
+/* селектори класів і дочірні селектори */
+blockquote > em {
+    color: blue;
+    font-style: italic;
+}
+
+/* сусідні селектори */
+h3 + hr {
+    border-top-style: inset;
+    border-top-width: thin;
+    border-top-color: blue;
+}
+
+/* селектори атрибутів */
+a[href] {
+    color: darkred;
+}
+
+/* селектори атрибутів [attr~=value] */
+[title~="Посилання"] {
+    font-weight: bold;
+}
+
+/* селектори атрибутів [attr|=value] */
+[lang|="uk"] {
+    font-family: "Segoe UI", sans-serif;
+}
+
+/* псевдокласи */
+a:link {
+    color: blue;
+}
+
+a:visited {
+    color: purple;
+}
+
+a:focus {
+    outline: 2px dashed orange;
+}
+
+input:enabled {
+    border-color: green;
+}
+
+input:checked {
+    background-color: yellow;
+}
+
+p:first-child {
+    color: darkgreen;
+}
+
+em:first-of-type {
+    text-decoration: underline;
+}
+
+/* псевдоелементи */
+p::first-line {
+    font-weight: bold;
+    color: darkslateblue;
+}
+
+h4::after {
+    content: " ✦";
+    color: gray;
+}
+
+/* межі та відступи */
+.info {
+    margin-bottom: 10px;
+    margin-right: 2%;
+    padding: 15px;
+    border-width: thin;
+    border-right-style: dashed;
+    border-right-color: lightgray;
+}
+
+/* позиціювання */
+footer {
+    display: table-footer-group;
+    clear: both;
+}
+
+header {
+    display: table;
+    position: static;
+}
+
+.news {
+    float: left;
+    width: 45%;
+    min-height: 200px;
+    margin: 2%;
+    border: 1px solid #ccc;
+    padding: 10px;
+    overflow: auto;
+    background: linear-gradient(45deg, #dddddd, #ffffff)
+}
+
+/* візуалізація */
+img {
+    max-width: 100%;
+    height: auto;
+    vertical-align: baseline;
+}
+
+/* колір і фон */
+.highlight {
+    background-color: #ffffcc !important;
+}
+
+.main {
+    color: #0033cc;
+    background-image: url('milk-bg.jpg'); /* не задіяно */
+    background-attachment: scroll;
+    background-position: center;
+}
